@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pasupuleti Dental Care | Tirupati's Premium Laser Center</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+:root{
+--primary:#023e8a;
+--secondary:#0077b6;
+--accent:#FFD700;
+--whatsapp:#25D366;
+--soft:#eef5ff;
+}
+
+/* RESET */
+
+{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#fdfdfd;
+color:#333;
+overflow-x:hidden;
+}
+
+/ TOP BAR /
+
+.top-bar{
+background:var(--primary);
+color:#fff;
+padding:8px 6%;
+display:flex;
+justify-content:space-between;
+font-size:14px;
+}
+
+/ NAVIGATION /
+
+nav{
+background:#fff;
+padding:18px 6%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+position:sticky;
+top:0;
+box-shadow:0 4px 15px rgba(0,0,0,0.05);
+z-index:1000;
+}
+
+.logo{
+font-weight:700;
+font-size:20px;
+color:var(--primary);
+text-decoration:none;
+}
+
+.nav-links{
+display:flex;
+gap:20px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#222;
+font-weight:600;
+}
+
+.btn-main{
+background:var(--primary);
+color:#fff;
+padding:10px 22px;
+border-radius:30px;
+text-decoration:none;
+}
+
+/ HERO /
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+padding:0 8%;
+background:linear-gradient(rgba(255,255,255,0.85),rgba(255,255,255,0.85)),
+url("https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80") center/cover;
+}
+
+.hero h2{
+font-size:48px;
+color:var(--primary);
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+max-width:500px;
+}
+
+/ SERVICES /
+
+.services{
+background:var(--soft);
+padding:80px 8%;
+text-align:center;
+}
+
+.services h2{
+font-size:32px;
+color:var(--primary);
+margin-bottom:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card i{
+font-size:35px;
+color:var(--secondary);
+margin-bottom:10px;
+}
+
+/ CONTACT /
+
+.contact{
+padding:80px 8%;
+text-align:center;
+}
+
+.contact h2{
+color:var(--primary);
+margin-bottom:10px;
+}
+
+/ FOOTER /
+
+footer{
+background:#111;
+color:#aaa;
+padding:30px;
+text-align:center;
+}
+
+/ WHATSAPP FLOAT */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+width:60px;
+height:60px;
+background:var(--whatsapp);
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#fff;
+font-size:28px;
+text-decoration:none;
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+<span><i class="fas fa-phone"></i> +91 79937 34243</span>
+<span>Mon-Sat 10AM - 8PM</span>
+<span>Tirupati</span>
+</div>
+
+<nav>
+
+<a href="#" class="logo">
+<i class="fas fa-tooth"></i> Pasupuleti Dental
+</a>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</div>
+
+<a href="https://wa.me/917993734243" class="btn-main">Book</a>
+
+</nav>
+
+<section class="hero">
+
+<div>
+<h2>Painless Laser Dentistry</h2>
+<p>Tirupati's trusted dental clinic for beautiful smiles and advanced treatments.</p>
+</div>
+
+</section>
+
+<section class="services" id="services">
+
+<h2>Our Treatments</h2>
+
+<div class="grid">
+
+<div class="card">
+<i class="fas fa-tooth"></i>
+<h4>Root Canal</h4>
+<p>Painless advanced root canal treatment.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-smile"></i>
+<h4>Smile Makeover</h4>
+<p>Whitening and cosmetic smile design.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-child"></i>
+<h4>Kids Dentistry</h4>
+<p>Gentle dental care for children.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-align-center"></i>
+<h4>Invisible Braces</h4>
+<p>Clear aligners for perfect teeth alignment.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Visit Our Clinic</h2>
+
+<p><strong>Address:</strong> Bharathi Nagar, Tirupati</p>
+<p><strong>Phone:</strong> +91 79937 34243</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Pasupuleti Dental Care – Tirupati</p>
+
+</footer>
+
+<a href="https://wa.me/917993734243" class="whatsapp">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
